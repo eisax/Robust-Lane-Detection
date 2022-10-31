@@ -102,6 +102,8 @@ def evaluate_model(model, test_loader, device, criterion):
 
 def get_parameters(model, layer_name):
     import torch.nn as nn
+import utils.transport
+import utils.session
     modules_skipped = (
         nn.ReLU,
         nn.MaxPool2d,
